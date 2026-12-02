@@ -1,10 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./templates/**/*.html",
-    "./parts/**/*.html",
+    "./*.php",
     "./patterns/**/*.php",
-    "./functions.php",
     "./assets/js/**/*.js"
   ],
   theme: {
