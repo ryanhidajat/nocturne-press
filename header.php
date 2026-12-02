@@ -92,3 +92,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</nav>
 	</div>
 </header>
+<?php if ( has_header_image() ) : ?>
+	<div class="np-custom-header">
+		<?php the_custom_header_markup(); ?>
+	</div>
+<?php endif; ?>

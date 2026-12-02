@@ -3,22 +3,22 @@ Contributors: dewitech
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A dark-first Full Site Editing (FSE) magazine and portfolio block theme crafted for design journals, photography publications, and creative studios.
+A dark-first hybrid PHP magazine and portfolio WordPress theme crafted for design journals, photography publications, and creative studios.
 
 == Description ==
 
-Nocturne Press is a modern WordPress Block Theme built on the DubstrapX7 dark-mode design lineage and engineered for Full Site Editing (`theme.json` v3). It pairs expressive editorial serif headlines with crisp system typography, generous breathing room, and high-contrast visual framing for both magazine stories and portfolio case studies.
+Nocturne Press is a modern hybrid PHP WordPress theme built on the DubstrapX7 dark-mode design lineage and powered by `theme.json` v3 design tokens. It pairs expressive editorial serif headlines with crisp system typography, generous breathing room, and high-contrast visual framing for both magazine stories and portfolio case studies.
 
 **Key Features:**
-* **Full Site Editing (FSE):** Built with `theme.json` v3, modular templates (`front-page`, `home`, `single`, `page`, `page-portfolio`, `archive`, `search`, `404`), and reusable `header` and `footer` template parts.
-* **Three Built-in Style Variations:** Nocturne Obsidian (default dark), Alabaster Edition (warm light magazine), and Monochrome Studio (high-contrast B&W photography).
+* **Hybrid PHP + `theme.json` v3:** Modular PHP templates (`front-page.php`, `index.php`, `single.php`, `page.php`, `page-portfolio.php`, `archive.php`, `search.php`, `404.php`, `comments.php`), Customizer support (`custom-logo`, `custom-header`, `custom-background`), and Gutenberg block styling via `theme.json`.
+* **Dark/Light Edition & Style Tokens:** Dark-first Obsidian default with an accessible light/dark toggle plus bundled style variations (`Alabaster Edition`, `Monochrome Studio`).
 * **Magazine & Portfolio Patterns:** Ready-to-insert editorial lead hero, 3-column magazine grid, visual portfolio showcase, manifesto pull-quote banner, and studio colophon CTA.
 * **Zero External Dependencies:** 100% local CSS and deferred Vanilla ES6+ JavaScript — no Google Fonts CDN, no jQuery bloat, and no third-party tracking.
-* **Accessible & Theme Unit Test Ready:** Semantic HTML5 landmarks, visible keyboard `:focus-visible` states, WCAG 2.1 AA+ color contrast across all style variations, and resilient typography/media handling.
+* **Accessible & Theme Unit Test Ready:** Semantic HTML5 landmarks, visible keyboard `:focus-visible` states, WCAG 2.1 AA+ color contrast, and full WordPress core alignment/caption/comment styles.
 
 == Installation ==
 
@@ -39,6 +39,11 @@ Go to **Appearance > Editor > Styles** and choose between the default **Nocturne
 Create a new page, assign the **Portfolio Showcase** page template in the Page sidebar, and insert or customize the **Nocturne Portfolio** block patterns.
 
 == Changelog ==
+
+= 1.0.1 =
+* Added WordPress core CSS classes in `style.css` (`.bypostauthor`, `.alignleft`, `.alignright`, `.aligncenter`, `.wp-caption`, `.wp-caption-text`, `.gallery-caption`, `.sticky`, `.screen-reader-text`) to satisfy Theme Check recommendations.
+* Added `add_theme_support( 'custom-header' )` with frontend header image markup and `add_theme_support( 'custom-background' )`.
+* Synced `readme.txt` documentation with the Hybrid PHP + `theme.json` v3 architecture.
 
 = 1.0.0 =
 * Initial public release of Nocturne Press.

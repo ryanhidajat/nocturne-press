@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NOCTURNE_PRESS_VERSION', '1.0.0' );
+define( 'NOCTURNE_PRESS_VERSION', '1.0.1' );
 
 /**
  * Sets up theme defaults and registers support for WordPress features.
@@ -39,6 +39,24 @@ function nocturne_press_setup(): void {
 			'width'       => 240,
 			'flex-height' => true,
 			'flex-width'  => true,
+		)
+	);
+	add_theme_support(
+		'custom-header',
+		array(
+			'default-image'      => '',
+			'default-text-color' => 'f4f4f5',
+			'width'              => 1440,
+			'height'             => 360,
+			'flex-width'         => true,
+			'flex-height'        => true,
+		)
+	);
+	add_theme_support(
+		'custom-background',
+		array(
+			'default-color' => '0b0b0c',
+			'default-image' => '',
 		)
 	);
 	add_theme_support(
