@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Alabaster Edition",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"color": "#faf9f6",
+					"name": "Warm Alabaster"
+				},
+				{
+					"slug": "surface",
+					"color": "#f1efe9",
+					"name": "Paper Surface"
+				},
+				{
+					"slug": "surface-alt",
+					"color": "#e7e4dc",
+					"name": "Soft Linen"
+				},
+				{
+					"slug": "contrast",
+					"color": "#111114",
+					"name": "Editorial Ink"
+				},
+				{
+					"slug": "muted",
+					"color": "#52525b",
+					"name": "Graphite Muted"
+				},
+				{
+					"slug": "accent",
+					"color": "#0369a1",
+					"name": "Deep Press Cyan"
+				},
+				{
+					"slug": "accent-hover",
+					"color": "#075985",
+					"name": "Press Cyan Hover"
+				},
+				{
+					"slug": "warm-accent",
+					"color": "#92400e",
+					"name": "Editorial Ochre"
+				},
+				{
+					"slug": "border",
+					"color": "#d6d3cb",
+					"name": "Paper Hairline"
+				}
+			]
+		}
+	}
+}

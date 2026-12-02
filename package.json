@@ -1,0 +1,13 @@
+{
+  "name": "nocturne-press",
+  "version": "1.0.0",
+  "description": "Nocturne Press — Dark-first WordPress FSE Magazine & Portfolio Block Theme",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/src/input.css -o ./assets/css/theme.css --watch",
+    "build": "tailwindcss -i ./assets/src/input.css -o ./assets/css/theme.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.4"
+  }
+}
